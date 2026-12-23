@@ -25,7 +25,7 @@
             android:id="@+id/textViewName"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="andraantariksa" />
+            android:text="randspace0" />
 
         <LinearLayout
             android:layout_width="match_parent"
